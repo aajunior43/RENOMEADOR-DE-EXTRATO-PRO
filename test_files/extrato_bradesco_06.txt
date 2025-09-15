@@ -1,0 +1,19 @@
+BANCO BRADESCO S.A.
+EXTRATO BANCÁRIO
+
+Agência: 2345-6
+Conta Corrente: 0987654-3
+Correntista: Carlos Mendes
+Período: 01/06/2024 a 30/06/2024
+
+03/06  CRÉDITO SALÁRIO                 3.800,00 +
+06/06  DÉBITO AUTOMÁTICO SEGURO         180,00 -
+10/06  COMPRA CARTÃO DÉBITO             67,45 -
+14/06  PIX RECEBIDO                    250,00 +
+18/06  SAQUE ATM                       200,00 -
+22/06  TRANSFERÊNCIA ENVIADA           350,00 -
+26/06  TARIFA PACOTE SERVIÇOS           25,90 -
+29/06  RENDIMENTO APLICAÇÃO             45,20 +
+
+Saldo Anterior: 2.156,78
+Saldo Atual: 5.428,63

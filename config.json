@@ -1,0 +1,91 @@
+{
+  "api_settings": {
+    "gemini_keys": [],
+    "rate_limit_seconds": 1.0,
+    "max_retries": 3,
+    "timeout_seconds": 30,
+    "circuit_breaker_threshold": 5,
+    "circuit_breaker_timeout": 300
+  },
+  "file_settings": {
+    "supported_extensions": [
+      ".pdf",
+      ".xlsx",
+      ".xls",
+      ".csv",
+      ".ofx",
+      ".qif",
+      ".txt"
+    ],
+    "max_file_size_mb": 100,
+    "backup_enabled": true,
+    "parallel_processing": false,
+    "encoding_detection": true,
+    "fallback_encodings": [
+      "utf-8",
+      "iso-8859-1",
+      "windows-1252",
+      "cp1252"
+    ]
+  },
+  "organization_settings": {
+    "folder_structure": "year/account/month",
+    "filename_pattern": "{year}-{month:02d}_{tipo}_{conta}_EXTRATO_{seq:03d}.{ext}",
+    "sanitize_filenames": true,
+    "max_filename_length": 255,
+    "duplicate_handling": "increment",
+    "organize_by_account": true,
+    "separate_by_file_type": false,
+    "preserve_originals": true,
+    "copy_instead_of_move": true,
+    "progress_logging": {
+      "enabled": true,
+      "log_file": "logs/processing_progress.log",
+      "checkpoint_interval": 10,
+      "resume_on_restart": true
+    },
+    "file_type_patterns": {
+      "pdf_corrente": "PDF_CONTA_CORRENTE",
+      "pdf_aplicacao": "PDF_CONTA_APLICACAO",
+      "ofx": "OFX"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "max_files": 10,
+    "max_size_mb": 10,
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "date_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "ui_preferences": {
+    "theme": "default",
+    "window_size": "800x600",
+    "remember_paths": true,
+    "auto_save_settings": true,
+    "progress_update_interval": 100
+  },
+  "performance": {
+    "cache_enabled": true,
+    "cache_ttl_hours": 1,
+    "memory_limit_mb": 512,
+    "disk_space_check": true,
+    "min_free_space_mb": 100,
+    "max_workers": 4,
+    "chunk_size_mb": 10,
+    "enable_cache": true
+  },
+  "verification_settings": {
+    "enabled": true,
+    "interval": 10,
+    "auto_correction": false,
+    "detailed_logging": true,
+    "verify_folder_structure": true,
+    "verify_filename_format": true,
+    "verify_file_content": true,
+    "minimum_success_rate": 0.8,
+    "max_issues_per_report": 10,
+    "correction_backup": true
+  },
+  "last_input_dir": "",
+  "last_output_dir": ""
+}

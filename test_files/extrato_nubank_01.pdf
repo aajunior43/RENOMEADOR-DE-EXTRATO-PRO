@@ -1,0 +1,20 @@
+Nubank
+Extrato da Conta
+
+Conta: 1234567-8
+Titular: Ana Costa
+Período: 01/05/2024 a 31/05/2024
+
+02/05/2024  Transferência recebida      +2.500,00
+05/05/2024  Compra no débito            -89,90
+08/05/2024  PIX enviado                 -150,00
+12/05/2024  Depósito                    +300,00
+15/05/2024  Pagamento de conta          -120,45
+18/05/2024  Cashback                    +5,50
+22/05/2024  Transferência enviada       -200,00
+25/05/2024  Rendimento                  +12,80
+28/05/2024  Compra no débito            -45,60
+30/05/2024  PIX recebido                +80,00
+
+Saldo inicial: R$ 1.234,56
+Saldo final: R$ 3.526,91

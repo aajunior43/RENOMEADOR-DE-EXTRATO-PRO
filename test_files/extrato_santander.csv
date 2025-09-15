@@ -1,0 +1,10 @@
+Data,Descrição,Valor,Tipo,Saldo
+01/03/2024,Saldo Anterior,0.00,SALDO,1850.45
+03/03/2024,Depósito Salário,4200.00,CREDITO,6050.45
+05/03/2024,Pagamento Cartão Crédito,-890.50,DEBITO,5159.95
+08/03/2024,Transferência Recebida,300.00,CREDITO,5459.95
+12/03/2024,Compra Débito Farmácia,-45.80,DEBITO,5414.15
+15/03/2024,PIX Enviado,-250.00,DEBITO,5164.15
+20/03/2024,Rendimento CDB,85.30,CREDITO,5249.45
+25/03/2024,Taxa Manutenção,-12.90,DEBITO,5236.55
+30/03/2024,Juros Remuneratórios,8.75,CREDITO,5245.30

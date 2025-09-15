@@ -1,0 +1,2305 @@
+2025-09-14 11:21:26,786 - __main__ - [31mERROR[0m - main:run_gui:135 - Erro ao importar módulos GUI: No module named 'gui.results_dialog'
+2025-09-14 11:23:45,972 - __main__ - [31mERROR[0m - main:run_gui:140 - Erro inesperado na interface gráfica
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\main.py", line 125, in run_gui
+    app = MainWindow(root)
+TypeError: MainWindow.__init__() takes 1 positional argument but 2 were given
+2025-09-14 11:25:22,556 - __main__ - [31mERROR[0m - main:run_gui:136 - Erro inesperado na interface gráfica
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\main.py", line 121, in run_gui
+    app = MainWindow()
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 34, in __init__
+    self.setup_variables()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 106, in setup_variables
+    config = config_manager.get_config()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'get_config'. Did you mean: 'load_config'?
+2025-09-14 11:26:02,238 - __main__ - [31mERROR[0m - main:run_gui:136 - Erro inesperado na interface gráfica
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\main.py", line 121, in run_gui
+    app = MainWindow()
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 41, in __init__
+    self.gemini_client = GeminiClient()
+                         ~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\Desktop\DEV\1\core\gemini_client.py", line 166, in __init__
+    raise ValueError("Nenhuma chave de API fornecida")
+ValueError: Nenhuma chave de API fornecida
+2025-09-14 11:27:07,816 - __main__ - [31mERROR[0m - main:run_gui:136 - Erro inesperado na interface gráfica
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\main.py", line 121, in run_gui
+    app = MainWindow()
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 42, in __init__
+    self.file_organizer = FileOrganizer()
+                          ~~~~~~~~~~~~~^^
+TypeError: FileOrganizer.__init__() missing 1 required positional argument: 'output_base_path'
+2025-09-14 11:29:14,738 - gui.main_window - [31mERROR[0m - main_window:open_settings:606 - Erro ao abrir configurações: 'ConfigManager' object has no attribute 'get_config'
+2025-09-14 11:31:18,755 - gui.main_window - [31mERROR[0m - main_window:open_settings:606 - Erro ao abrir configurações: 'ConfigManager' object has no attribute 'get_config'
+2025-09-14 11:31:30,633 - gui.main_window - [31mERROR[0m - main_window:save_settings:661 - Erro ao salvar configurações: 'ConfigManager' object has no attribute 'get_config'
+2025-09-14 12:05:49,634 - gui.settings_dialog - [31mERROR[0m - settings_dialog:apply_settings:705 - Erro ao aplicar configurações: 'api'
+2025-09-14 12:05:52,642 - gui.settings_dialog - [31mERROR[0m - settings_dialog:apply_settings:705 - Erro ao aplicar configurações: 'api'
+2025-09-14 12:10:35,393 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT 4049-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:35,582 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT 4049-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:36,030 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 3496-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,207 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 3496-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,264 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 3866-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,390 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 3866-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,439 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5373-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,473 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5373-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,573 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5473-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,764 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5473-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,809 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5498-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,838 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5498-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,891 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5569-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:38,978 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5569-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,028 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5765-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,061 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 5765-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,122 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8112-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,152 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8112-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,213 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8955-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,248 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8955-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,295 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8958-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,322 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 8958-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,480 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9194-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:39,652 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9199-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,159 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9199-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,301 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9280-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,456 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9280-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,504 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9433-1 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,547 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9433-1.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:40,667 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9434-X INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,073 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 9434-X.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,137 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11360-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,186 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11360-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,235 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11866-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,269 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11866-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,308 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11965-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,344 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 11965-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,418 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 12153-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,477 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 12153-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,526 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13051-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,567 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13051-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:41,585 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13555-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:42,050 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13555-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:42,122 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13556-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:42,211 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13556-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:42,528 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13653-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,090 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13653-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,303 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13665-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,627 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 13665-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,683 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 14657-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,743 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 14657-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,819 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 14890-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:43,891 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 14980-3 INEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:44,136 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15113-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:44,718 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15113-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:44,764 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15387-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:44,793 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15387-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,168 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15736-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,614 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15736-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,659 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15800-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,699 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 15800-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,753 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17199-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,844 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17199-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,893 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17402-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,933 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17402-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:45,980 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17451-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,024 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17451-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,077 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17521-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,113 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17521-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,164 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17537-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,198 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17537-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,241 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17624-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,273 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17624-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,317 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17625-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,357 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 17625-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,402 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 18401-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,463 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 18401-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,508 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 18525-6 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,544 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 18525-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,588 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 19013-6 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,620 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 19013-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,673 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 20147-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,731 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 20147-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,781 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 20907-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,816 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 20907-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,860 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 21382-9 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,891 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 21382-9.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,934 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 22504-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,973 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 22504-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:46,995 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 22749-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,035 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 22749-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,091 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 23636-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,131 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 23636-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,199 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 25555-6 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,265 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 25555-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,320 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 26926-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,370 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27522-0 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,406 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27522-0.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,451 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27694-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,486 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27694-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,539 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27752-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,571 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27752-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,614 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27756-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,653 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27756-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,700 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27757-6 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,763 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27757-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,860 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27762-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,902 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27762-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:47,983 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27916-1 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,050 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 27916-1.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,092 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 28142-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,127 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 28142-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,143 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29460-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,172 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29460-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,214 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29466-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,251 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29466-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,296 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29467-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,331 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29467-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,385 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29744-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,418 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29744-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,457 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29782-8 INEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,489 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29782-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,505 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 29926-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,522 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30507-3 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,559 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30507-3.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,601 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30508-1 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,637 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30508-1.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,685 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30589-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,728 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30589-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,782 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30590-1 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,815 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30590-1.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,877 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30835-8 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,911 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30835-8.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:48,957 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30870-6 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,001 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 30870-6.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,076 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31115-4 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,182 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31115-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,232 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31116-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,264 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31116-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,308 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31168-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,339 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 31168-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,356 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32741-7 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,387 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32741-7.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,407 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32742-5 INEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,452 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32742-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,475 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32885-5 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,512 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 32885-5.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,565 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 58042-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,604 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 58042-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,662 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 283142-2 INVEST.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,730 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL 283142-2.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:49,998 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar EXT ABRIL9194-4.pdf: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,220 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato67699434.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,235 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676918389.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,243 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676918635.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,252 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676922989.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,263 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676926489.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,312 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676928758.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,522 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676934967.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,607 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676938660.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,725 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676940495.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,735 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676953732.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,847 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676954739.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,856 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676954984 (1).ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,867 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676954984.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,943 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676955697.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,952 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676957657.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,967 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676981124.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,977 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676989559.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:50,986 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676989583.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,154 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676991944.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,371 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676991995.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,464 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676992800.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,474 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato676994331.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,531 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769113603.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,541 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769118664.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,551 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769119652.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,614 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769121533.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,623 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769130516.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,842 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769135550.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:51,905 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769135569.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,155 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769136530.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,334 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769136654.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,388 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769146579.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,451 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769148903.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,821 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769151130.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:52,834 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769153877.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,105 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769157368.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,114 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769158003.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,184 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769171999.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,195 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769174025.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,209 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769174513.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,221 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769175218.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,233 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769175374.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,245 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769176249.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,258 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769176257.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,471 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769183881.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,483 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769184012.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,493 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769184152.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,503 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769184160.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,513 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769184179.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,523 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769185256.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,534 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769188867.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,543 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769188875.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,554 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189766.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,566 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189774.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,576 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189782.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,586 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189790.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,597 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189804.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,608 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189812.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,618 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769189820.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,627 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769190136.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,636 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769190144.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,690 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769201472.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,701 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769201480.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,712 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769201561.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,730 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769201588.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,741 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769201618.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,751 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769205834.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,760 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769208078.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,770 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769213829.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,780 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769215872.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,793 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769225045.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,803 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769227498.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,814 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769232025.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,824 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769236365.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,837 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769244570.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,893 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769247871.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,904 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769247898.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,964 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769255556.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:53,973 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769260215.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,138 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769261270.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,153 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769269263.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,163 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769274739.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,173 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769275220.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,185 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769276944.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,195 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769277134.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,206 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769277525.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,219 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769277568.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,231 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769277576.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,244 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769277622.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,307 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769279161.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,370 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769279269.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,384 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769281425.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,402 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769288101.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,416 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769294608.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,426 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769294667.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,438 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769294675.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,487 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769294896.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,498 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769295752.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,508 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769297445.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,518 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769297828.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,532 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769299073.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,542 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769301159.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,552 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769301760.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,562 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769303445.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,637 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769303712.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,652 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769303720.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,662 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305073.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,673 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305081.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,800 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305707.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,810 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305715.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,820 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305898.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,828 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769305901.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,924 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769306479.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,951 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769306673.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,968 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769308358.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,983 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769308471.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:54,995 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769308706.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,222 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769309761.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,301 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769311154.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,312 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769311162.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,321 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769311189.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,331 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769311197.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,348 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769311685.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,405 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769312002.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,418 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769325619.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,428 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769325643.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,439 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769327417.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,450 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769327425.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,466 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769328855.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,479 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato6769580422.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,539 - gui.main_window - [31mERROR[0m - main_window:process_files_thread:615 - Erro ao processar Extrato67692831422.ofx: 'GeminiClient' object has no attribute 'extract_data'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 568, in process_files_thread
+    result = self.process_single_file(file_path)
+  File "C:\Users\Administrator\Desktop\DEV\1\gui\main_window.py", line 658, in process_single_file
+    extracted_data = self.gemini_client.extract_data(text_content, file_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GeminiClient' object has no attribute 'extract_data'
+2025-09-14 12:10:55,590 - gui.main_window - [31mERROR[0m - main_window:show_results:813 - Erro ao mostrar resultados: ResultsDialog.__init__() missing 1 required positional argument: 'stats'

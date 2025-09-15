@@ -1,0 +1,50 @@
+{
+  "banco": "CAIXA ECONÔMICA FEDERAL",
+  "agencia": "0987",
+  "conta": "00123456-7",
+  "titular": "Pedro Oliveira",
+  "periodo": {
+    "inicio": "2024-04-01",
+    "fim": "2024-04-30"
+  },
+  "movimentacoes": [
+    {
+      "data": "2024-04-02",
+      "descricao": "CREDITO SALARIO",
+      "valor": 3200.00,
+      "tipo": "C"
+    },
+    {
+      "data": "2024-04-05",
+      "descricao": "DEBITO AUTOMATICO FINANCIAMENTO",
+      "valor": -680.50,
+      "tipo": "D"
+    },
+    {
+      "data": "2024-04-10",
+      "descricao": "PIX RECEBIDO",
+      "valor": 120.00,
+      "tipo": "C"
+    },
+    {
+      "data": "2024-04-15",
+      "descricao": "COMPRA CARTAO DEBITO",
+      "valor": -75.30,
+      "tipo": "D"
+    },
+    {
+      "data": "2024-04-20",
+      "descricao": "TRANSFERENCIA ENVIADA",
+      "valor": -400.00,
+      "tipo": "D"
+    },
+    {
+      "data": "2024-04-25",
+      "descricao": "RENDIMENTO POUPANCA",
+      "valor": 18.45,
+      "tipo": "C"
+    }
+  ],
+  "saldo_inicial": 1456.78,
+  "saldo_final": 3639.43
+}

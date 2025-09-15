@@ -1,0 +1,55 @@
+{
+  "banco": "C6 BANK",
+  "conta": "123456",
+  "titular": "Juliana Ferreira",
+  "periodo": {
+    "inicio": "2024-10-01",
+    "fim": "2024-10-31"
+  },
+  "transacoes": [
+    {
+      "data": "2024-10-02",
+      "descricao": "Salário Empresa ABC",
+      "valor": 3600.00,
+      "tipo": "entrada"
+    },
+    {
+      "data": "2024-10-05",
+      "descricao": "Pagamento Cartão Crédito",
+      "valor": -750.00,
+      "tipo": "saida"
+    },
+    {
+      "data": "2024-10-08",
+      "descricao": "PIX Recebido",
+      "valor": 200.00,
+      "tipo": "entrada"
+    },
+    {
+      "data": "2024-10-12",
+      "descricao": "Compra Débito Supermercado",
+      "valor": -189.45,
+      "tipo": "saida"
+    },
+    {
+      "data": "2024-10-15",
+      "descricao": "Transferência Enviada",
+      "valor": -300.00,
+      "tipo": "saida"
+    },
+    {
+      "data": "2024-10-20",
+      "descricao": "Cashback C6",
+      "valor": 15.80,
+      "tipo": "entrada"
+    },
+    {
+      "data": "2024-10-25",
+      "descricao": "Rendimento CDB",
+      "valor": 42.30,
+      "tipo": "entrada"
+    }
+  ],
+  "saldo_inicial": 2345.67,
+  "saldo_final": 4964.32
+}
